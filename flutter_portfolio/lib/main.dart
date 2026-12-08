@@ -77,7 +77,7 @@ class _PortfolioPageState extends State<PortfolioPage> {
     try {
       opened = await launchUrl(
         uri,
-        webOnlyWindowName: uri.scheme == 'mailto' ? '_self' : '_blank',
+        webOnlyWindowName: uri.scheme == 'mailto' ? null : '_blank',
       );
     } catch (_) {
       // Keep a visible fallback if the browser refuses to open the link.
