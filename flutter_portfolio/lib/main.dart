@@ -75,7 +75,10 @@ class _PortfolioPageState extends State<PortfolioPage> {
   Future<void> open(Uri uri) async {
     var opened = false;
     try {
-      opened = await launchUrl(uri, webOnlyWindowName: uri.scheme == 'mailto' ? '_self' : '_blank');
+      opened = await launchUrl(
+        uri,
+        webOnlyWindowName: uri.scheme == 'mailto' ? '_self' : '_blank',
+      );
     } catch (_) {
       // Keep a visible fallback if the browser refuses to open the link.
     }
@@ -89,7 +92,7 @@ class _PortfolioPageState extends State<PortfolioPage> {
   @override
   Widget build(BuildContext context) {
     final width = MediaQuery.sizeOf(context).width;
-    final compact = width < 760;
+    final compact = width < 900;
     final padding = width < 420 ? 18.0 : (compact ? 28.0 : 42.0);
     final visible = projects.where(
       (p) => filter == PlatformFilter.all || p.platform == filter,
@@ -188,8 +191,7 @@ class _PortfolioPageState extends State<PortfolioPage> {
                               const SectionHeading(
                                 index: '01 / PROJECTS',
                                 title: 'Selected work',
-                                detail:
-                                    'Production mobile apps across financial services, healthcare, and consumer products.',
+                                detail: 'Production mobile apps across financial services, healthcare, and consumer products.',
                               ),
                               const SizedBox(height: 24),
                               Wrap(
@@ -263,8 +265,7 @@ class _PortfolioPageState extends State<PortfolioPage> {
                               const SectionHeading(
                                 index: '02 / EXPERIENCE',
                                 title: 'Career',
-                                detail:
-                                    'From native Swift development to leading production Flutter work.',
+                                detail: 'From native Swift development to leading production Flutter work.',
                               ),
                               const SizedBox(height: 22),
                               for (final item in experience) ...[
@@ -286,8 +287,7 @@ class _PortfolioPageState extends State<PortfolioPage> {
                                 const SectionHeading(
                                   index: '03 / CONTACT',
                                   title: 'Let’s talk mobile.',
-                                  detail:
-                                      'For senior mobile engineering roles or freelance Flutter and iOS projects.',
+                                  detail: 'For senior mobile engineering roles or freelance Flutter and iOS projects.',
                                 ),
                                 const SizedBox(height: 14),
                                 const SelectableText(

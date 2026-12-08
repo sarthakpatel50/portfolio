@@ -91,21 +91,18 @@ const experience = [
     dates: 'FEB 2024 – PRESENT',
     role: 'Senior Software Developer',
     company: 'BDO India',
-    detail:
-        'Lead Flutter development for Private Client Servicing, with a focus on architecture, performance, and API integration.',
+    detail: 'Lead Flutter development for Private Client Servicing, with a focus on architecture, performance, and API integration.',
   ),
   (
     dates: 'JUL 2021 – FEB 2024',
     role: 'Senior Software Developer',
     company: 'Agile Infoways',
-    detail:
-        'Delivered Flutter and iOS apps, worked with clients, mentored junior developers, and shipped apps to the stores.',
+    detail: 'Delivered Flutter and iOS apps, worked with clients, mentored junior developers, and shipped apps to the stores.',
   ),
   (
     dates: 'DEC 2018 – JUN 2021',
     role: 'Software Developer',
     company: 'byPeople Technologies',
-    detail:
-        'Built and shipped Flutter and iOS apps, taking features from implementation through release.',
+    detail: 'Built and shipped Flutter and iOS apps, taking features from implementation through release.',
   ),
 ];

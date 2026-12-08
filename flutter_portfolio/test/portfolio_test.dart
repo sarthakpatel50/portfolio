@@ -3,7 +3,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:sarthak_portfolio/main.dart';
 
 void main() {
-  for (final width in [320.0, 768.0, 1440.0]) {
+  for (final width in [320.0, 768.0, 900.0, 1024.0, 1440.0]) {
     testWidgets('renders at width $width with no layout errors', (
       tester,
     ) async {
