@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <base href="$FLUTTER_BASE_HREF">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Sarthak Patel, senior mobile engineer. Explore Flutter and native iOS projects across financial services, healthcare, and consumer apps.">
+  <meta name="theme-color" content="#0c1412">
+  <meta property="og:title" content="Sarthak Patel · Mobile Engineer">
+  <meta property="og:description" content="Flutter and native iOS engineering portfolio.">
+  <meta property="og:url" content="https://sarthakpatel50.github.io/portfolio/">
+  <link rel="canonical" href="https://sarthakpatel50.github.io/portfolio/">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <title>Sarthak Patel · Mobile Engineer</title>
+  <style>
+    html, body { margin:0; background:#0c1412; color:#e9f0ec; font:16px system-ui,sans-serif; min-height:100%; }
+    #boot { position:fixed; inset:0; display:grid; place-content:center; padding:1rem; text-align:center; }
+    #boot a { color:#83efbe; }
+  </style>
+</head>
+<body>
+  <div id="boot">
+    <p>Sarthak Patel · Mobile Engineer</p>
+    <p role="status">Loading the Flutter portfolio…</p>
+    <p><a href="mailto:sarthakpatel50@gmail.com">Email Sarthak</a></p>
+  </div>
+  <noscript><p>This portfolio needs JavaScript to run. <a href="mailto:sarthakpatel50@gmail.com">Email Sarthak</a>.</p></noscript>
+  <script>
+    window.addEventListener('flutter-first-frame', function () {
+      document.getElementById('boot')?.remove();
+    }, { once: true });
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
